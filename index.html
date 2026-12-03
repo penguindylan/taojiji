@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://penguindylan.github.io/taojiji/image/taojiji-icon.png">
 <meta property="og:image:width" content="480">
 <meta property="og:image:height" content="480">
-<link rel="stylesheet" href="style.css?v=hero-carousel-aligned-v12">
+<link rel="stylesheet" href="style.css?v=early-bird-nav-v13">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 </head>
 <body>
@@ -50,6 +50,10 @@
 <nav>
 <a class="nav-logo" href="#product" aria-label="陶集吉首頁"><img src="image/taojiji_logo.png" alt="陶集吉團隊 Logo"></a>
 <a href="#product">產品介紹</a><a href="#itinerary">行程</a><a href="#food-map">美食地圖</a><a href="#pricing">費用資訊</a><a href="#faq">常見問題</a><a href="#contact">關於我們</a>
+<div class="early-bird-countdown" role="timer" aria-live="off">
+<span class="countdown-label">早鳥倒數</span>
+<strong id="early-bird-time">計算中</strong>
+</div>
 <a class="nav-registration" href="https://docs.google.com/forms/d/e/1FAIpQLSclbFfBKrzFCrsW6_NclU2vk8vbNCHOPrp3_LXHIhSmJqPGXA/viewform?usp=header" target="_blank" rel="noopener noreferrer">馬上報名</a>
 </nav>
 <main>
@@ -191,8 +195,8 @@
 </section>
 <section id="pricing">
 <h2><span class="section-label">費用資訊</span></h2>
-<p class="pricing-intro">兩人方案每人 NT$999；三至五人同行另有團體優惠，兩人成團。早鳥優惠依報名人數計算團體總價，詳見下方方案。</p>
-<div class="pricing-early-bird"><span>最低兩人成團・依同行人數採團體定價</span><strong>早鳥 NT$1,799<small>／兩人團起</small></strong></div>
+<p class="pricing-intro">成團日期為 2026/12/20（星期日）。兩人方案每人 NT$999；三至五人同行另有團體優惠，兩人成團。早鳥優惠依報名人數計算團體總價，詳見下方方案。</p>
+<div class="pricing-early-bird"><span>最低兩人成團・依同行人數採團體定價</span><strong>早鳥 NT$1,799<small>／兩人團起；優惠至 2026/12/13</small></strong></div>
 <div class="pricing-cards">
 <article class="pricing-card"><p>兩人同行</p><strong>NT$1,998</strong><span>NT$999／人</span><span class="pricing-early-total">早鳥 NT$1,799</span></article>
 <article class="pricing-card"><p>三人同行</p><strong>NT$2,799</strong><span>平均 NT$933／人</span><span class="pricing-early-total">早鳥 NT$2,699</span></article>
@@ -227,7 +231,7 @@
 </details>
 <details class="faq-item">
 <summary>行程費用是多少？哪些項目不包含？</summary>
-<p>兩人方案為 NT$1,998（NT$999／人）；三人 NT$2,799、四人 NT$3,699、五人 NT$4,599，三至五人方案平均每人約 NT$920–933。早鳥團體價維持兩人 NT$1,799、三人 NT$2,699、四人 NT$3,599、五人 NT$4,499。最低兩人成團。費用包含專人導覽、手拉坯 DIY、陶瓷博物館門票及阿嬤ㄟ豆花；不含往返交通與午餐，購物或額外體驗也不在已列項目內。優惠期限、名額、付款方式、取消或改期規則請以報名表及主辦方回覆為準。<a href="#pricing">查看費用資訊</a></p>
+<p>成團日期為 2026/12/20（星期日），早鳥優惠至 2026/12/13 結束。兩人方案為 NT$1,998（NT$999／人）；三人 NT$2,799、四人 NT$3,699、五人 NT$4,599，三至五人方案平均每人約 NT$920–933。早鳥團體價維持兩人 NT$1,799、三人 NT$2,699、四人 NT$3,599、五人 NT$4,499。最低兩人成團。費用包含專人導覽、手拉坯 DIY、陶瓷博物館門票及阿嬤ㄟ豆花；不含往返交通與午餐，購物或額外體驗也不在已列項目內。名額、付款方式、取消或改期規則請以報名表及主辦方回覆為準。<a href="#pricing">查看費用資訊</a></p>
 </details>
 <details class="faq-item">
 <summary>鶯歌美食地圖怎麼使用？店家資訊會即時更新嗎？</summary>
@@ -241,7 +245,7 @@
 <div class="registration-heading">
 <span class="registration-eyebrow">TAO JI JI · YINGGE DAY TOUR</span>
 <h3 id="registration-form-title">報名鶯歌親子一日遊</h3>
-<p>請透過線上表單填寫同行人數與行程偏好，完成後送出報名資料。</p>
+<p>成團日期：2026/12/20（星期日）；早鳥優惠至 2026/12/13。請透過線上表單填寫同行人數與行程偏好，完成後送出報名資料。</p>
 </div>
 <a class="registration-submit" href="https://docs.google.com/forms/d/e/1FAIpQLSclbFfBKrzFCrsW6_NclU2vk8vbNCHOPrp3_LXHIhSmJqPGXA/viewform?usp=header" target="_blank" rel="noopener noreferrer">前往填寫報名表</a>
 </div>
@@ -352,6 +356,28 @@ document.addEventListener("visibilitychange", () => {
   else startHeroCarousel();
 });
 startHeroCarousel();
+
+const earlyBirdCountdown = document.querySelector(".early-bird-countdown");
+const earlyBirdTime = document.querySelector("#early-bird-time");
+const earlyBirdEnd = new Date("2026-12-14T00:00:00+08:00").getTime();
+
+function updateEarlyBirdCountdown() {
+  const remaining = earlyBirdEnd - Date.now();
+  if (remaining <= 0) {
+    earlyBirdTime.textContent = "早鳥優惠已結束";
+    earlyBirdCountdown.classList.add("is-ended");
+    return;
+  }
+  const totalSeconds = Math.floor(remaining / 1000);
+  const days = Math.floor(totalSeconds / 86400);
+  const hours = Math.floor((totalSeconds % 86400) / 3600);
+  const minutes = Math.floor((totalSeconds % 3600) / 60);
+  const seconds = totalSeconds % 60;
+  earlyBirdTime.textContent = `${days}天 ${String(hours).padStart(2, "0")}:${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+}
+
+updateEarlyBirdCountdown();
+window.setInterval(updateEarlyBirdCountdown, 1000);
 
 const pageSections = Array.from(document.querySelectorAll("main section, footer[id]"));
 const sectionLinks = Array.from(document.querySelectorAll('nav a[href^="#"]:not(.nav-logo)'));
@@ -507,7 +533,7 @@ function answerAssistantQuestion(question) {
     return { text: "預計 09:30 在鶯歌火車站集合，10:00 參觀陶瓷博物館，途中經過透明景觀電梯，約 12:30 在老街自行安排午餐，14:00 走訪新旺集瓷，15:40 到阿嬤ㄟ豆花，約 16:30 回到鶯歌火車站解散。時間為行程規劃參考，可能依現場狀況調整；建議預留返程交通彈性。", link: { label: "查看完整行程", url: "#itinerary" } };
   }
   if (/早鳥|套裝|價格|門票|票價|多少錢|費用|花費|免費/.test(text)) {
-    return { text: "兩人成團。2 人方案 NT$1,998（NT$999／人）；3 人 NT$2,799、4 人 NT$3,699、5 人 NT$4,599。早鳥團體價維持 2 人 NT$1,799、3 人 NT$2,699、4 人 NT$3,599、5 人 NT$4,499。費用包含專人導覽、手拉坯 DIY、陶瓷博物館門票及阿嬤ㄟ豆花；不含往返交通和午餐，其他購物或額外體驗依現場為準。早鳥期限、名額、付款及取消改期規則請以報名表和主辦方回覆為準。", link: { label: "查看費用資訊", url: "#pricing" } };
+    return { text: "成團日期為 2026/12/20（星期日），早鳥優惠至 2026/12/13 結束。最低兩人成團。2 人方案 NT$1,998（NT$999／人）；3 人 NT$2,799、4 人 NT$3,699、5 人 NT$4,599。早鳥團體價為 2 人 NT$1,799、3 人 NT$2,699、4 人 NT$3,599、5 人 NT$4,499。費用包含專人導覽、手拉坯 DIY、陶瓷博物館門票及阿嬤ㄟ豆花；不含往返交通和午餐，其他購物或額外體驗依現場為準。名額、付款及取消改期規則請以報名表和主辦方回覆為準。", link: { label: "查看費用資訊", url: "#pricing" } };
   }
   if (/小朋友|小孩|親子|推車|兒童|孩子/.test(text)) {
     return { text: "行程以親子陶藝、博物館參觀與老街步行為主，包含手拉坯 DIY；適合程度仍需依孩子年齡、步行狀況及體驗店家規範評估。建議穿好走的鞋、帶飲水與防曬或雨具，並由家長全程陪同。推車、無障礙通行、特殊照護或過敏需求，請報名前先向主辦方確認場地與安排。" };
